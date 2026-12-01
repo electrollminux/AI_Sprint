@@ -100,7 +100,7 @@ def settle_greedy(expenses: list[Expense]) -> list[str]:
 if __name__ == "__main__":
     expenses = [
         # Uneven division: Rs. 100 split equally among A, B, C
-        Expense(payer="A", amount=100, shares={"A": 1, "B": 1, "C": 1}, split_type="weight"),
+        Expense(payer="A", amount=1000, shares={"A": 1, "B": 1, "C": 1}, split_type="weight"),
         # Payer not in shares + unequal weights: B pays Rs. 300 for A (2 parts) and C (1 part)
         Expense(payer="B", amount=300, shares={"A": 2, "C": 1}, split_type="weight"),
         # Exact shares: C pays Rs. 250 for A (150) and B (100)
